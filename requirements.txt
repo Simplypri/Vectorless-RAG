@@ -1,0 +1,8 @@
+pageindex
+groq
+python-dotenv
+pageindex
+groq
+python-dotenv
+jupyter
+ipykernel
